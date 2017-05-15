@@ -5,5 +5,7 @@ My Blog是基于Docker+SpringBoot+Mybatis+thymeleaf的开源Java博客系统，�
 # Quick Start
 
 [1.如何部署My Blog]()<br/>
+- [1.1 安装Docker环境]()<br/>
+- [1.2 安装docker-compose]()<br/>
 [2.开发环境下运行My Blog]()<br/>
 [3.开发环境下运行My Blog]()<br/>
