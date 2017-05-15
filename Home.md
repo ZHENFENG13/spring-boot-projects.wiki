@@ -13,3 +13,5 @@ My Blog是基于Docker+SpringBoot+Mybatis+thymeleaf的开源Java博客系统，�
 [3.非docker环境运行My Blog](https://github.com/ZHENFENG13/My-Blog/wiki/3-%E9%9D%9Edocker%E7%8E%AF%E5%A2%83%E8%BF%90%E8%A1%8CMy-Blog)<br/>
 
 [4.开发环境运行代码](https://github.com/ZHENFENG13/My-Blog/wiki/4-%E5%BC%80%E5%8F%91%E7%8E%AF%E5%A2%83%E8%BF%90%E8%A1%8C%E4%BB%A3%E7%A0%81)
+
+[**常见问题**](https://github.com/ZHENFENG13/My-Blog/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
