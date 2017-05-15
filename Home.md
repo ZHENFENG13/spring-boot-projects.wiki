@@ -8,5 +8,5 @@ My Blog是基于Docker+SpringBoot+Mybatis+thymeleaf的开源Java博客系统，�
 - [1.1 安装Docker环境](https://github.com/ZHENFENG13/My-Blog/wiki/1.1-安装Docker环境)<br/>
 - [1.2 安装docker-compose](https://github.com/ZHENFENG13/My-Blog/wiki/1.2-%E5%AE%89%E8%A3%85docker-compose)<br/>
 
-[2.开发环境下运行My Blog]()<br/>
+[2.通过共享镜像直接部署My Blog]()<br/>
 [3.My Blog]()<br/>
