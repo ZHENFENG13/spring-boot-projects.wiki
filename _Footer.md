@@ -1,1 +1,1 @@
-![My Blog](https://blog.hanshuai.xin/user/img/logo.png)
+如果你在安装或使用过程中遇到无法解决的问题可以发邮件到1034683568@qq.com
