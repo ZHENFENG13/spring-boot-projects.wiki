@@ -101,3 +101,7 @@ mvn clean install -Dmaven.test.skip=true
 java -jar my-blog-3.0.1-SNAPSHOT.jar
 ```
 即可启动web浏览器进行访问，端口默认为8080。
+
+6、新增了启动脚本
+
+sh my-blog.sh start
