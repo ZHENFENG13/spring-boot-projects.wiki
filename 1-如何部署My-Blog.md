@@ -44,7 +44,9 @@ myblog
 
 首先启动docker，然后运行启动脚本<br/>
 ```sh run.sh```<br/>
-启动成功后即可访问，首页地址如:```http://localhost:28080```,后台地址如:```http://localhost:28080/admin```
+启动成功后即可访问<br/>
+首页地址如:```http://localhost:28080```,后台地址如:```http://localhost:28080/admin```<br/>
+默认账密：admin 123456<br/>
 
 # 查看日志
 ```docker-compose logs -f```
