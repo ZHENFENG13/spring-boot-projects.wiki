@@ -43,8 +43,8 @@ myblog
 # 使用脚本启动
 
 首先启动docker，然后运行启动脚本<br/>
-```sh run.sh```
-启动成功后即可访问，首页地址如:http://localhost:28080,后台地址如:http://localhost:28080/admin
+```sh run.sh```<br/>
+启动成功后即可访问，首页地址如:```http://localhost:28080```,后台地址如:```http://localhost:28080/admin```
 
 # 查看日志
 ```docker-compose logs -f```
