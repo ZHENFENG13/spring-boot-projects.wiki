@@ -1,53 +1,89 @@
-# 依赖环境
-
-## JDK8
-在命令行下输入：java -version 进行查看，如果您还没有JDK8环境，请点击[这里](https://www.baidu.com/s?ie=utf-8&f=8&rsv_bp=0&rsv_idx=1&tn=baidu&wd=安装jdk8)
-
-## Maven
-需要使用Maven进行打包构建
-
-## Docker
-简化配置、提高开发效率、隔离应用、快速部署等优点，使得容器技术为广大开发、运维人员提供便利，[安装Docker环境](https://github.com/ZHENFENG13/My-Blog/wiki/1.1-安装Docker环境)<br/>
-
-
-## docker-compose
-Docker Compose是一个用来定义和运行复杂应用的Docker工具，在本项目中主要做的是多容器管理及部署，[安装docker-compose](https://github.com/ZHENFENG13/My-Blog/wiki/1.2-%E5%AE%89%E8%A3%85docker-compose)<br/>
+# 关于此次#3.1.1更新
+收到朋友们的一些反馈，有些朋友对docker可能不是特别熟悉，因此将docker相关的文件放到docker-extension中作为一个组件而不是必要的目录，因此将整个目录结构优化了一次，想要使用docker相关功能的可以用docker方式部署，但是对于大多数朋友来说，还是习惯于使用jar包部署，考虑至此，重新修改了部分配置文件，使得方式的选择更加灵活。
 
 # 下载项目
+```
+# 进入磁盘目录，如/data
+
+cd /data
+
+git clone https://github.com/ZHENFENG13/My-Blog.git
+```
 
 目录结构如下：
+
 ```
 myblog
-    ├── mysql
+    ├── docker-extension
+         ├── my-blog
+         ├── mysql
+         ├── docker-compose.yml
+         └── run.sh
     ├── src
-         ├── main/docker
          ├── main/java
          └── main/resources
-    ├── docker-compose.yml
     ├── pom.xml
-    └── run.sh
+    └── my-blog.sh
 ```
+
 对应为：
+
 ```
-项目名称
-    ├── 打包mysql镜像的Dockerfile文件及相关脚本
+myblog
+    ├── docker扩展目录
+         ├── myblog镜像
+         ├── mysql镜像
+         ├── docker-compose配置文件
+         └── docker方式启动脚本
     ├── src
-         ├── 打包myblog镜像的Dockerfile文件及相关脚本
          ├── java代码
          └── 配置文件及网站静态资源
-    ├── docker-compose模板文件
-    ├── pom文件
-    └── 启动脚本
+    ├── pom.xml
+    └── 非docker方式启动脚本
 ```
 
-# 使用脚本启动
+# 部署方式
 
-首先启动docker，然后运行启动脚本<br/>
-```sh run.sh```<br/>
+有docker启动和jar包启动两种方式，默认为jar包启动。
+
+确认基础环境搭建完成之后，即可进行部署，详见[基础环境](https://github.com/ZHENFENG13/My-Blog/wiki/1.0-%E5%9F%BA%E7%A1%80%E7%8E%AF%E5%A2%83)。
+
+# jar包启动my-blog(默认)
+
+- 导入数据库文件，docker-extension/mysql/schema.sql
+
+- 修改配置文件中的mysql地址和账密，默认为localhost:3306,修改为你的地址即可，配置文件路径为：main/resources/application-default.properties
+
+```
+# 修改脚本执行权限
+chmod +x my-blog.sh
+
+#启动mysql
+sh -x my-blog.sh start
+
+```
+
 启动成功后即可访问<br/>
-首页地址如:```http://localhost:28080```,后台地址如:```http://localhost:28080/admin```<br/>
+首页地址:```http://localhost:8080```<br/>
+后台地址:```http://localhost:8080/admin```<br/>
 默认账密：admin 123456<br/>
 
-# 查看日志
-```docker-compose logs -f```
+# docker启动my-blog(docker)
+
+```
+#进入docker目录
+cd docker-extension
+
+#权限
+chmod +x run.sh
+
+#启动
+sh -x run.sh
+
+```
+
+启动成功后即可访问<br/>
+首页地址:```http://localhost:28080```<br/>
+后台地址:```http://localhost:28080/admin```<br/>
+默认账密：admin 123456<br/>
 
