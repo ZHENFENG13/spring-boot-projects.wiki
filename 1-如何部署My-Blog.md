@@ -80,6 +80,9 @@ chmod +x run.sh
 #启动
 sh -x run.sh
 
+#重启
+docker-compose restart
+
 ```
 
 启动成功后即可访问<br/>
