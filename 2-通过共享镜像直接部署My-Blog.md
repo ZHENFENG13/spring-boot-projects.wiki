@@ -1,19 +1,26 @@
+
 此方法不需要下载代码，可直接通过共享在阿里云仓库的镜像进行部署，如果docker和docker-compose已经安装好，只需做以下修改即可：
 
 原docker-compose.yml内容改为：
 
 ```
-mysql:
-  image: registry.cn-hangzhou.aliyuncs.com/13/blog_database
-  expose: 
-  - "3306"
 
-myblog:
-  image: registry.cn-hangzhou.aliyuncs.com/13/myblog
+#此脚本于2017年7月24日再次更新
+
+mysql:
+  image: registry.cn-hangzhou.aliyuncs.com/13/myblog:mysql
+
+ 测试时使用
+  ports:
+   - 13306:3306
+
+my-blog:
+  image: registry.cn-hangzhou.aliyuncs.com/13/myblog:blog
   ports:
    - 28080:8080
   links:
    - mysql
+
 
 ```
 
