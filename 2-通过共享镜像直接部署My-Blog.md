@@ -10,7 +10,7 @@
 mysql:
   image: registry.cn-hangzhou.aliyuncs.com/13/myblog:mysql
 
- 测试时使用
+ #测试时使用
   ports:
    - 13306:3306
 
