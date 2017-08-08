@@ -5,7 +5,7 @@
 
 ```
 
-#此脚本于2017年7月24日再次更新
+#此脚本于2017年8月9日再次更新
 
 mysql:
   image: registry.cn-hangzhou.aliyuncs.com/13/myblog:mysql
