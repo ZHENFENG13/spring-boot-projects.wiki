@@ -21,7 +21,39 @@ My Blog是基于Docker+SpringBoot+Mybatis+thymeleaf的开源Java博客系统，�
 
 # Problems
 
-[**常见问题**](https://github.com/ZHENFENG13/My-Blog/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+### 安装完成后要登录后台，博客后台的初始账密是什么？
+
+账号：admin
+密码：123456
+
+### 找不到数据库sql文件?
+
+docker-extension/mysql目录下，schema.sql文件
+
+### 如何部署到tomcat服务器？
+[将MyBlog部署至tomcat服务器](https://github.com/ZHENFENG13/My-Blog/wiki/3.2-%E5%B0%86My-Blog%E9%83%A8%E7%BD%B2%E5%88%B0tomcat(%E9%9D%9Edocker%E7%8E%AF%E5%A2%83))
+
+### 不想使用默认的端口8080端口如何修改?
+
+在resource文件夹下有application.properties文件，文档中有一行配置:
+```
+server.port=8080
+```
+
+将8080改为你想要的端口即可。
+
+### 数据库地址如何修改?
+
+在resource文件夹下有application-jdbc.properties文件，文档中有一行配置:
+```
+spring.datasource.url=jdbc:mysql://mysql:3306/tale?useSSL=false&useUnicode=true&characterEncoding=utf-8&zeroDateTimeBehavior=convertToNull&autoReconnect=true
+
+```
+地址改为你的数据库地址即可。
+
+### 项目如何上线？在公网上也可以访问？
+
+[My-Blog搭建过程：如何让一个网站从零到可以上线访问](https://github.com/ZHENFENG13/My-Blog/wiki/%E4%B8%8A%E7%BA%BF%E5%8F%8A%E5%A4%87%E6%A1%88%E7%9B%B8%E5%85%B3)
 
 # Preview
 
