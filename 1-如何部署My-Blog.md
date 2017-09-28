@@ -90,3 +90,4 @@ docker-compose restart
 后台地址:```http://localhost:28080/admin```<br/>
 默认账密：admin 123456<br/>
 
+mac上运行run.sh脚本时报错,可以参考一下这篇文章：[Docker on Mac上的Remote API 远程控制](https://github.com/ZHENFENG13/My-Blog/wiki/Docker-on-Mac%E4%B8%8A%E7%9A%84Remote-API-%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6)
