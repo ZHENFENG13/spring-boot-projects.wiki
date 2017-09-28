@@ -26,6 +26,10 @@ My Blog是基于Docker+SpringBoot+Mybatis+thymeleaf的开源Java博客系统，�
 账号：admin
 密码：123456
 
+### mac上运行run.sh脚本时报错，无法构建镜像
+
+可以参考一下这篇文章：[Docker on Mac上的Remote API 远程控制](https://github.com/ZHENFENG13/My-Blog/wiki/Docker-on-Mac%E4%B8%8A%E7%9A%84Remote-API-%E8%BF%9C%E7%A8%8B%E6%8E%A7%E5%88%B6)
+
 ### 找不到数据库sql文件?
 
 docker-extension/mysql目录下，schema.sql文件
