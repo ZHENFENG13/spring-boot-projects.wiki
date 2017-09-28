@@ -10,6 +10,8 @@ Failed to execute goal com.spotify:docker-maven-plugin:0.3.258:build (default) o
 
 ## 解决办法
 
+本地运行如下代码即可：
+
 ```
 docker run -d -v /var/run/docker.sock:/var/run/docker.sock -p 2375:2375 bobrik/socat TCP4-LISTEN:2375,fork,reuseaddr UNIX-CONNECT:/var/run/docker.sock
 
